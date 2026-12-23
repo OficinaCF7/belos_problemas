@@ -1,0 +1,384 @@
+{
+  "id": 26,
+  "titulo": "Glossário",
+  "tipo": "geométrico",
+  "blocos_enunciado": [
+    {
+      "tipo": "texto",
+      "texto": "G1 – Amplitude de um ângulo: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Medida da abertura entre os dois lados de um ângulo, normalmente expressa em graus."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G2 – Ângulo: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Região do plano limitada por duas semirretas com a mesma origem (o vértice)."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G3 – Ângulo externo de polígono: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Ângulo formado por uma semirreta que contém um lado do polígono e o prolongamento de um lado adjacente."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G4 – Ângulo interno de polígono: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Ângulo formado no interior de um polígono por duas semirretas que contenham dois lados consecutivos."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G5 – Ângulos complementares: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Dois ângulos cuja soma das amplitudes é igual a \\({90}^{∘}\\)."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G6 – Ângulos de lados paralelos: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Dois ângulos cujos lados são respetivamente paralelos; têm a mesma amplitude se forem ambos agudos ou ambos obtusos, ou são suplementares se um for agudo e o outro obtuso."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G7 – Ângulos suplementares: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Dois ângulos cuja soma das amplitudes é igual a \\({180}^{∘}\\)."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G8 – Ângulos verticalmente opostos: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Dois ângulos com o mesmo vértice cujos lados de um são o prolongamento dos lados do outro; têm sempre a mesma amplitude."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G9 – Área: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Medida da extensão de uma superfície plana."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G10 – Axioma: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Proposição ou princípio matemático aceite como verdadeiro sem necessidade de demonstração."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G11 – Axiomas de Euclides: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Conjunto de cinco postulados básicos formulados por Euclides que fundamentam a geometria plana clássica."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G12 – Classificação de triângulos: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Agrupamento de triângulos de acordo com o comprimento dos seus lados (equilátero, isósceles, escaleno) ou a amplitude dos seus ângulos (acutângulo, retângulo, obtusângulo)."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G13 – Conjuntos numéricos: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Agrupamentos de números com características comuns (como os naturais, inteiros, racionais, irracionais, reais, …)."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G14 – Cosseno de um ângulo agudo: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Num triângulo retângulo, é a razão entre o comprimento do cateto adjacente ao ângulo e o comprimento da hipotenusa."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G15 – Cubo: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Poliedro regular (sólido platónico) com 6 faces quadradas congruentes, 12 arestas e 8 vértices."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G16 – Diagonal de um polígono: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Segmento de reta que une dois vértices não consecutivos de um polígono."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G17 – Dual de um poliedro: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Poliedro obtido ligando os centros de cada face de um poliedro original; as faces de um correspondem aos vértices do outro."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G18 – Elementos de Euclides: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Obra matemática da Antiguidade, escrita por Euclides, que sistematiza os conhecimentos de geometria e teoria dos números da época."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G19 – Múltiplo de um número: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Resultado da multiplicação desse número por qualquer número inteiro."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G20 – Números compostos: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Números naturais maiores do que 1 que possuem mais de dois divisores (além de 1 e de si próprios)."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G21 – Números primos: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Números naturais maiores que 1 que apenas têm dois divisores: o 1 e o próprio número."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G22 – Números quadrados: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Números que resultam da multiplicação de um número natural por si mesmo (ex.: \\(1,4,9,16…\\))."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G23 – Octaedro: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Poliedro com 8 faces; o octaedro regular é um sólido platónico com 8 faces triangulares equiláteras, 12 arestas e 6 vértices."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G24 – Paralelogramo: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Quadrilátero cujos lados opostos são paralelos e têm o mesmo comprimento."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G25 – Pirâmide quadrangular: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Sólido geométrico cuja base é um quadrilátero (frequentemente um quadrado) e cujas faces laterais são triângulos que convergem para um único vértice."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G26 – Poliedro: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Sólido geométrico limitado exclusivamente por faces planas poligonais."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G27 – Polígono: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Figura geométrica plana e fechada limitada por uma linha poligonal, ou seja, constituída por segmentos de reta."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G28 – Polígono convexo: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Polígono em que qualquer segmento de reta que una dois dos seus pontos fica totalmente contido no seu interior."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G29 – Ponto médio de um segmento de reta: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Ponto que divide um segmento de reta em duas partes de igual comprimento."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G30 – Potência de um número: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Expressão que representa a multiplicação repetida de um número (a base) por si mesmo um determinado número de vezes (o expoente)."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G31 – Quadrado mágico: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Grelha quadrada preenchida com números em que a soma dos valores de cada linha, cada coluna e cada diagonal principal é sempre a mesma."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G32 – Raiz cúbica: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Número que, multiplicado por si próprio três vezes (elevado ao cubo), dá como resultado o número original."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G33 – Raiz quadrada: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Número não negativo que, multiplicado por si próprio (elevado ao quadrado), dá como resultado o número original."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G34 – Razões trigonométricas: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Relações (quocientes) entre os comprimentos dos lados de um triângulo retângulo em função de um dos seus ângulos agudos (seno, cosseno e tangente)."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G35 – Retas secantes: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Duas retas situadas no mesmo plano que se cruzam num único ponto."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G36 – Seno de um ângulo agudo: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Num triângulo retângulo, é a razão entre o comprimento do cateto oposto ao ângulo e o comprimento da hipotenusa."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G37 – Tangente de um ângulo agudo: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Num triângulo retângulo, é a razão entre o comprimento do cateto oposto ao ângulo e o comprimento do cateto adjacente."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G38 – Triângulo: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Polígono com 3 lados, 3 vértices e 3 ângulos internos cuja soma é \\({180}^{∘}\\)."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G39 – Triângulo acutângulo: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Triângulo cujos três ângulos internos são agudos (menores que \\({90}^{∘}\\))."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G40 – Triângulo equilátero: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Triângulo que tem os três lados com o mesmo comprimento e os três ângulos iguais a \\({60}^{∘}\\)."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G41 – Triângulo escaleno: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Triângulo cujos três lados têm todos comprimentos diferentes."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G42 – Triângulo isósceles: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Triângulo que tem pelo menos dois lados com o mesmo comprimento."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G43 – Triângulo obtusângulo: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Triângulo que possui um ângulo obtuso (maior do que \\({90}^{∘}\\) e menor do que \\({180}^{∘}\\))."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G44 – Triângulo retângulo: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Triângulo que possui um ângulo reto (\\({90}^{∘}\\))."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G45 – Triângulos congruentes: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Triângulos que têm a mesma forma e o mesmo tamanho, ou seja, lados e ângulos correspondentes iguais."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G46 – Triângulos semelhantes: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Triângulos que têm a mesma forma (ângulos correspondentes iguais e lados correspondentes proporcionais), podendo ter tamanhos diferentes."
+    },
+    {
+      "tipo": "texto",
+      "texto": "G47 – Volume: "
+    },
+    {
+      "tipo": "texto",
+      "texto": "Medida do espaço tridimensional ocupado por um corpo ou sólido geométrico."
+    }
+  ],
+  "ajudas": []
+}

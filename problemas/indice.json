@@ -1,0 +1,77 @@
+[
+  {
+    "numero": 0,
+    "titulo": "Glossário",
+    "pasta": "glossario"
+  },
+  {
+    "numero": 1,
+    "titulo": "Lo-shu",
+    "pasta": "problema_01"
+  },
+  {
+    "numero": 2,
+    "titulo": "Seno de 60º",
+    "pasta": "problema_02"
+  },
+  {
+    "numero": 3,
+    "titulo": "Seno de 45º",
+    "pasta": "problema_03"
+  },
+  {
+    "numero": 4,
+    "titulo": "Quadrados num tabuleiro",
+    "pasta": "problema_04"
+  },
+  {
+    "numero": 5,
+    "titulo": "Volume do cubo e do seu dual",
+    "pasta": "problema_05"
+  },
+  {
+    "numero": 6,
+    "titulo": "Número mínimo de perguntas para adivinhar um número de telemóvel",
+    "pasta": "problema_006"
+  },
+  {
+    "numero": 7,
+    "titulo": "Quadrado de um número primo, maior do que dois, adicionado a um número entre 100 e 200",
+    "pasta": "problema_007"
+  },
+  {
+    "numero": 8,
+    "titulo": "Quadrado de um número primo, maior do que dois, adicionado a um número entre 100 e 200",
+    "pasta": "problema_008"
+  },
+  {
+    "numero": 14,
+    "titulo": "Lados paralelos de um paralelogramo",
+    "pasta": "problema_014"
+  },
+  {
+    "numero": 17,
+    "titulo": "Pontos médios de um quadrilátero",
+    "pasta": "problema_017"
+  },
+  {
+    "numero": 25,
+    "titulo": "Lúnulas de Hipócrates",
+    "pasta": "problema_025"
+  },
+  {
+    "numero": 26,
+    "titulo": "Quadrado de um número primo, maior do que dois, adicionado a um número entre 100 e 200",
+    "pasta": "problema_026"
+  },
+  {
+    "numero": 27,
+    "titulo": "Como quadrar qualquer polígono?",
+    "pasta": "problema_027"
+  },
+  {
+    "numero": 33,
+    "titulo": "Lado do hexágono regular é igual ao raio da circunferência circunscrita",
+    "pasta": "problema_033"
+  }
+]

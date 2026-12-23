@@ -1,0 +1,52 @@
+{
+  "id": 1,
+  "titulo": "Lo-shu",
+  "tipo": "numérico",
+  "enunciado": [
+    "Num quadrado 3×3, como o da figura, coloque todos os algarismos de 1 a 9, de modo que as somas dos que se situam em cada linha, coluna ou diagonal sejam iguais.",
+    "\\[\\begin{array}{|c|c|c|}\\hline\\phantom{0}&\\phantom{0}&\\phantom{0}\\\\\\hline\\phantom{0}&\\phantom{0}&\\phantom{0}\\\\\\hline\\phantom{0}&\\phantom{0}&\\phantom{0}\\\\\\hline\\end{array}\\]",
+    "Em diversos livros encontrará lendas associadas a este diagrama chinês que tem milhares de anos."
+  ],
+  "ajudas": [
+    {
+      "texto": [
+        "A soma que se pretende obter chama-se soma mágica e designa-se por S.",
+        "Qual será a soma mágica (S) para o quadrado mágico 3×3 deste problema?"
+      ],
+      "imagens": []
+    },
+    {
+      "texto": [
+        "No quadrado 3×3, colocamos os algarismos de 1 a 9. A sua soma 1+2+3+4+5+6+7+8+9 é igual a 45, ou seja, se pensarmos nas 3 linhas (podia ser nas 3 colunas), em cada uma delas a soma dos seus algarismos é S, então 3×S=45, assim, S=15.",
+        "Já sabemos que a soma mágica, S, é 15.",
+        "Tente, de novo, resolver o problema."
+      ],
+      "imagens": []
+    },
+    {
+      "texto": "Que algarismo(s) pode colocar no quadrado central?",
+      "imagens": []
+    },
+    {
+      "texto": "Pode colocar o algarismo 1 no quadrado central? E o 2? E o 9?",
+      "imagens": []
+    },
+    {
+      "texto": [
+        "Não podemos colocar o algarismo 1 no quadrado central, pois temos que colocar o 2 num dos quadrados laterais e, na linha, coluna ou diagonal onde ficam o 1 e o 2, não é possível obter a soma 15 (o máximo que se consegue é 12, colocando o algarismo 9 no terceiro quadrado dessa fila).",
+        "Por razões análogas, não podemos colocar, no quadrado central, os algarismos 2, 3, 4, 6, 7, 8 ou 9.",
+        "Só resta o algarismo 5 para esse quadrado.",
+        "Tente colocar os restantes algarismos nos oito quadrados laterais."
+      ],
+      "imagens": []
+    }
+  ],
+  "resolucao": {
+    "imagens": [],
+    "passos": [
+      "O quadrado mágico 3×3 é:",
+      "\\[\\begin{array}{|c|c|c|}\\hline 4&9&2\\\\\\hline 3&5&7\\\\\\hline 8&1&6\\\\\\hline\\end{array}\\]",
+      "Pode ter obtido uma disposição diferente desta, quanto aos algarismos nos quadrados laterais, mas considera-se a mesma solução por uma se obter a partir de outra através de rotações ou simetrias do quadrado 3×3."
+    ]
+  }
+}
