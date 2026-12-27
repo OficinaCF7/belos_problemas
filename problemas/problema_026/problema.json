@@ -46,36 +46,36 @@
         {
           "tipo": "texto",
           "texto": "        Como podemos supor que a é um segmento que é o dobro do unitário, ou seja, que um segmento de comprimento \\(\\frac{a}{2}\\) é um segmento unitário, basta construir um segmento de comprimento \\(\\sqrt{b}\\), esse segmento será o lado do quadrado com área igual à do triângulo."
-        },
-        {
-          "tipo": "texto",
-          "texto": "Ajuda 4 (ou Resolução?)"
-        },
-        {
-          "tipo": "texto",
-          "texto": "        Construa o ponto médio (E) de [BD], a altura do [ABC] referente à base [AC]."
-        },
-        {
-          "tipo": "texto",
-          "texto": "        Na reta AC, construa um segmento com o mesmo comprimento de [DE], é o [CG]."
-        },
-        {
-          "tipo": "imagem",
-          "ficheiro": "image2.png"
-        },
-        {
-          "tipo": "texto",
-          "texto": "        Como [CG] é o segmento unitário e queremos um segmento de comprimento igual a \\(\\sqrt{\\overline{AC}}\\), usando a Proposição XIV do Livro II dos Elementos de Euclides."
-        },
-        {
-          "tipo": "texto",
-          "texto": "        Desenhe a semicircunferência que tem [AG] como diâmetro."
-        },
-        {
-          "tipo": "texto",
-          "texto": "        [CH] é o segmento pretendido, cujo comprimento é \\(\\sqrt{\\overline{AC}}\\) e que será o lado do quadrado que tem a mesma área de [ABC]."
         }
       ]
     }
-  ]
+  ],
+  "resolucao": {
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "        Construa o ponto médio (E) de [BD], a altura do [ABC] referente à base [AC]."
+      },
+      {
+        "tipo": "texto",
+        "texto": "        Na reta AC, construa um segmento com o mesmo comprimento de [DE], é o [CG]."
+      },
+      {
+        "tipo": "imagem",
+        "ficheiro": "image2.png"
+      },
+      {
+        "tipo": "texto",
+        "texto": "        Como [CG] é o segmento unitário e queremos um segmento de comprimento igual a \\(\\sqrt{\\overline{AC}}\\), usando a Proposição XIV do Livro II dos Elementos de Euclides."
+      },
+      {
+        "tipo": "texto",
+        "texto": "        Desenhe a semicircunferência que tem [AG] como diâmetro."
+      },
+      {
+        "tipo": "texto",
+        "texto": "        [CH] é o segmento pretendido, cujo comprimento é \\(\\sqrt{\\overline{AC}}\\) e que será o lado do quadrado que tem a mesma área de [ABC]."
+      }
+    ]
+  }
 }
