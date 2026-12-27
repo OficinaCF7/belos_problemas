@@ -1,132 +1,81 @@
 {
   "id": 26,
-  "titulo": "Quadrado de um número primo, maior do que dois, adicionado a um número entre 100 e 200",
+  "titulo": "Outra forma de quadrar um triângulo",
   "tipo": "geométrico",
   "blocos_enunciado": [
     {
       "tipo": "texto",
-      "texto": "        Em IN, os primeiros cem números primos são: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 157, 163, 167, 173, 179, 181, 191, 193, 197, 199, 211, 223, 227, 229, 233, 239, 241, 251, 257, 263, 269, 271, 277, 281, 283, 293, 307, 311, 313, 317, 331, 337, 347, 349, 353, 359, 367, 373, 379, 383, 389, 397, 401, 409, 419, 421, 431, 433, 439, 443, 449, 457, 461, 463, 467, 479, 487, 491, 499, 503, 509, 521, 523 e 541."
-    },
-    {
-      "tipo": "texto",
-      "texto": "        Os múltiplos de 8 entre 100 e 201 são: 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192 e 200."
-    },
-    {
-      "tipo": "texto",
-      "texto": "        É fácil memorizar que 120, 160 e 200 são múltiplos de 8."
-    },
-    {
-      "tipo": "texto",
-      "texto": "        Sem grande esforço, conseguimos saber, mentalmente, o resto da divisão por 8 de um número entre 100 e 200."
-    },
-    {
-      "tipo": "texto",
-      "texto": "        Por exemplo, qual é o resto da divisão por 8 de 141?"
-    },
-    {
-      "tipo": "texto",
-      "texto": "        Como 160 é múltiplo de 8, também são 152, 144 e 136. Então ao dividirmos 137 por 8, obtemos resto 1; com o 138, resto 2; com o 139, resto 3; com o 140, resto 4 e com o 141, resto 5."
-    },
-    {
-      "tipo": "texto",
-      "texto": "        Os números primos maiores do que 2 são ímpares, então são um múltiplo de 4 mais uma unidade ou um múltiplo de 4 mais 3 unidades, ou seja, se p é um número primo maior do que 2 então p = 4.k + 1 ou p = 4.k + 3, para algum número natural k."
-    },
-    {
-      "tipo": "texto",
-      "texto": "        Exemplos:     31 = 4 × 7 + 3, o k é o 7. "
-    },
-    {
-      "tipo": "texto",
-      "texto": "53 = 4 × 13 + 1, o k é o 13."
-    },
-    {
-      "tipo": "texto",
-      "texto": "        Vejamos o que acontece se calculamos o quadrado de um número primo maior do que 2."
-    },
-    {
-      "tipo": "texto",
-      "texto": "        Como vimos, qualquer número primo maior do que 2 só pode ser de uma de duas formas possíveis."
-    },
-    {
-      "tipo": "texto",
-      "texto": "        Se um número primo p é da forma 4.k + 1 temos que: "
-    },
-    {
-      "tipo": "texto",
-      "texto": "\\[\\begin{aligned}{p}^{2} &={\\left(4.k+1\\right)}^{2} \\\\ &=\\left(4.k+1\\right).\\left(4.k+1\\right) \\\\ &=4.k.4.k+4.k+4.k+1\\times 1 \\\\ &=:16.{k}^{2}+8.k+1 \\\\ &=8.\\left(2.{k}^{2}+k\\right)+1\\end{aligned}\\]"
-    },
-    {
-      "tipo": "texto",
-      "texto": "        Como \\(2.{k}^{2}+k\\) é um número natural, concluímos que \\({p}^{2}\\) é um múltiplo de 8 mais uma unidade, ou seja, o resto da divisão de \\({p}^{2}\\) por 8 é 1."
-    },
-    {
-      "tipo": "texto",
-      "texto": "        Se um número primo p é da outra forma, ou seja, p = 4.k + 3, então temos que:"
-    },
-    {
-      "tipo": "texto",
-      "texto": "\\[{p}^{2}={\\left(4.k+3\\right)}^{2}=\\left(4.k+3\\right).\\left(4.k+3\\right)=\\]"
-    },
-    {
-      "tipo": "texto",
-      "texto": "\\[=4.k.4.k+4.k.3+3\\times 4.k+3\\times 3=\\]"
-    },
-    {
-      "tipo": "texto",
-      "texto": "\\[{=16.k}^{2}+12.k+12.k+9=\\]"
-    },
-    {
-      "tipo": "texto",
-      "texto": "\\[=16.{k}^{2}+24.k+9=\\]"
-    },
-    {
-      "tipo": "texto",
-      "texto": "\\[=8\\times 2.{k}^{2}+8\\times 3.k+8\\times 1+1=\\]"
-    },
-    {
-      "tipo": "texto",
-      "texto": "\\[=8.\\left(2.{k}^{2}+3.k+1\\right)+1\\]"
-    },
-    {
-      "tipo": "texto",
-      "texto": "        Como \\(2.{k}^{2}+3.k+1\\) é um número natural, concluímos que \\({p}^{2}\\) é um múltiplo de 8 mais uma unidade, ou seja, o resto da divisão de \\({p}^{2}\\) por 8 é 1."
-    },
-    {
-      "tipo": "texto",
-      "texto": "        Com o exposto atrás podemos pensar num cálculo simples que é sempre um sucesso, principalmente entre os mais novos."
-    },
-    {
-      "tipo": "texto",
-      "texto": "        Pede à pessoa A (Ana) que pense e diga um número entre 100 e 200. Depois pede à pessoa B (Beatriz) que escolha um número primo maior do que 2, calcule o seu quadrado e o adicione ao número indicado pela Ana, finalmente, que divida o resultado por 8. Nessa divisão há 8 possíveis restos: 0, 1, 2, 3, 4, 5, 6 ou 7."
-    },
-    {
-      "tipo": "texto",
-      "texto": "        Agora, cabe-lhe a si adivinhar esse resto. Como faria?"
+      "texto": "        Tente uma maneira alternativa para quadrar um triângulo. Pense, por exemplo, em condensar, numa só, as 3 proposições de Euclides, referidas no problema anterior."
     }
   ],
-  "ajudas": [],
-  "resolucao": {
-    "blocos": [
-      {
-        "tipo": "texto",
-        "texto": "        Apenas um exemplo:"
-      },
-      {
-        "tipo": "texto",
-        "texto": "        Suponhamos que a Ana diz o número 179, cujo resto da divisão por 8 é 3. "
-      },
-      {
-        "tipo": "texto",
-        "texto": "        Independentemente do número primo p que a Beatriz escolhe, o resto da divisão de \\({p}^{2}\\)+ 179 por 8 é 4."
-      },
-      {
-        "tipo": "texto",
-        "texto": "        É necessário ter cuidado na seguinte situação: a pessoa A escolhe um número a cujo resto da divisão por 8 é 7, então ao adicionar 1 podíamos pensar num resto 8, mas, na realidade, \\({p}^{2}+a\\) é múltiplo de 8, logo o resto da divisão por 8 é zero."
-      },
-      {
-        "tipo": "texto",
-        "texto": "        Pode pensar que adicionar o número entre 100 e 200 cria-lhe dificuldades. Tem toda a razão, mas repare, sem esse complemento, o resto da divisão de \\({p}^{2}\\) (com p > 2) por 8 é sempre 1. Facilmente lhe descobrem o “truque”."
-      }
-    ]
-  }
+  "ajudas": [
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        Desenhe um triângulo, tome um lado para base e construa a altura referente a essa base."
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        A figura pedida na Ajuda 1 pode ser "
+        },
+        {
+          "tipo": "imagem",
+          "ficheiro": "image1.png"
+        },
+        {
+          "tipo": "texto",
+          "texto": "        A área deste triângulo é igual à área de um retângulo em que um dos lados mede b, se o outro lado medir quanto?"
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        A área do triângulo [ABC] da Ajuda 2 é igual à área do retângulo cujos lados meçam b e \\(\\frac{a}{2}\\)."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Agora só precisa quadrar o retângulo."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Como podemos supor que a é um segmento que é o dobro do unitário, ou seja, que um segmento de comprimento \\(\\frac{a}{2}\\) é um segmento unitário, basta construir um segmento de comprimento \\(\\sqrt{b}\\), esse segmento será o lado do quadrado com área igual à do triângulo."
+        },
+        {
+          "tipo": "texto",
+          "texto": "Ajuda 4 (ou Resolução?)"
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Construa o ponto médio (E) de [BD], a altura do [ABC] referente à base [AC]."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Na reta AC, construa um segmento com o mesmo comprimento de [DE], é o [CG]."
+        },
+        {
+          "tipo": "imagem",
+          "ficheiro": "image2.png"
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Como [CG] é o segmento unitário e queremos um segmento de comprimento igual a \\(\\sqrt{\\overline{AC}}\\), usando a Proposição XIV do Livro II dos Elementos de Euclides."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Desenhe a semicircunferência que tem [AG] como diâmetro."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        [CH] é o segmento pretendido, cujo comprimento é \\(\\sqrt{\\overline{AC}}\\) e que será o lado do quadrado que tem a mesma área de [ABC]."
+        }
+      ]
+    }
+  ]
 }

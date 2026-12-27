@@ -35,16 +35,6 @@
     "pasta": "problema_006"
   },
   {
-    "numero": 7,
-    "titulo": "Quadrado de um número primo, maior do que dois, adicionado a um número entre 100 e 200",
-    "pasta": "problema_007"
-  },
-  {
-    "numero": 8,
-    "titulo": "Quadrado de um número primo, maior do que dois, adicionado a um número entre 100 e 200",
-    "pasta": "problema_008"
-  },
-  {
     "numero": 14,
     "titulo": "Lados paralelos de um paralelogramo",
     "pasta": "problema_014"
