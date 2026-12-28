@@ -1,0 +1,69 @@
+{
+  "id": 12,
+  "titulo": "Amplitude de um ângulo externo de um triângulo",
+  "tipo": "geométrico",
+  "blocos_enunciado": [
+    {
+      "tipo": "texto",
+      "texto": "        Relacione a amplitude de um ângulo externo de um triângulo com as amplitudes dos ângulos internos do mesmo triângulo."
+    }
+  ],
+  "ajudas": [
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        Desenhe um triângulo e o ângulo externo num dos vértices."
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "imagem",
+          "ficheiro": "image1.png"
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Relacione δ com γ."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        E, depois, relacione δ com α e β."
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        O ângulo ACD é um ângulo raso."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Ora, os ângulos γ e δ formam o ângulo ACD, logo são suplementares. Assim, sabendo γ, determina-se δ calculando 180º - γ, ou seja, δ = 180º - γ."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Por um problema anterior (soma das amplitudes dos ângulos internos), sabemos que 180º é uma medida de amplitude que se consegue com as medidas das amplitudes dos ângulos internos de um triângulo. De que forma?"
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        Como a soma das medidas das amplitudes dos 3 ângulos internos de um triângulo é 180º então também temos "
+        },
+        {
+          "tipo": "texto",
+          "texto": "    \\(δ=180^\\circ -γ=α+β+γ-γ=α+β\\)."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Provámos, assim, que a medida da amplitude de um ângulo externo de um triângulo é igual à soma das medidas das amplitudes dos dois ângulos internos, desse triângulo, não adjacentes ao ângulo externo."
+        }
+      ]
+    }
+  ]
+}

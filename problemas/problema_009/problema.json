@@ -1,0 +1,129 @@
+{
+  "id": 9,
+  "titulo": "O mais velho toca violino",
+  "tipo": "geométrico",
+  "blocos_enunciado": [
+    {
+      "tipo": "texto",
+      "texto": "        A primeira vez que resolvi este problema foi à mesa de um café, frequentava o décimo ano, tinha então 15 ou 16 anos. Um amigo, conhecendo o meu interesse pela resolução de problemas, colocou-o da seguinte forma:"
+    },
+    {
+      "tipo": "texto",
+      "texto": "        Dois amigos, que não se viam há muito tempo, encontram-se numa rua. Cumprimentam-se efusivamente e na conversa que se seguiu o senhor B perguntou ao senhor A, “o que tens feito?”, o senhor A respondeu, “entre muitas outras coisas, casei e já tenho 3 filhos”, o outro, após felicitá-lo, perguntou-lhe, “que idades têm os teus filhos?”, o senhor A, que não esquecera a paixão do senhor B por enigmas, passou ao desafio, “em vez de te dizer as idades deles, serás tu a adivinhá-las, o produto das idades é 36 e a soma é o número daquela porta”, é claro, ambos viram o número da porta em questão, mas nós não temos essa informação. Após alguma reflexão o senhor B disse ao senhor A, “olha, com esses dados, não é possível resolver o enigma e saber as idades dos teus filhos”, o senhor A pensou um pouco e disse, “tens razão, vou dar-te mais uma pista, o mais velho toca violino”, agora, o senhor B conseguiu determinar as idades dos 3 filhos do senhor A. Como fez?"
+    }
+  ],
+  "ajudas": [
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        Escreva todas as possibilidades para que o produto das 3 idades seja 36."
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        Existem 8 ternos de números inteiros positivos cujo produto é 36 e são: (1, 1, 36); (1, 2, 18); (1, 3, 12); (1, 4, 9); (1, 6, 6); (2, 2, 9); (2, 3, 6) e (3, 3, 4)."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Temos que admitir a possibilidade de haver gémeos e, apesar de algumas situações serem pouco habituais, temos que considerá-las como possíveis soluções."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Qualquer uma destas 8 hipóteses satisfaz a informação acerca do produto das 3 idades, por isso, é necessário ter em atenção as outras informações."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Recordemos que o senhor A disse: “a soma das idades é o número daquela porta”."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Então, é conveniente adicionar os ternos de cada uma das 8 hipóteses."
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        As somas dos ternos de números das 8 hipóteses já depuradas são:"
+        },
+        {
+          "tipo": "texto",
+          "texto": "1+1+36=38;    1+2+18=21;    1+3+12=16;    1+4+9=14;"
+        },
+        {
+          "tipo": "texto",
+          "texto": "1+6+6=13;    2+2+9=13;    2+3+6=11;    3+3+4=10."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Nada impede que o número de polícia de uma porta seja qualquer dos encontrados atrás."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Mas, atentemos à observação do senhor B: “olha, com esses dados, não é possível resolver o enigma”, com a qual o senhor A concordou."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        O que quer dizer, no contexto do problema, este diálogo?"
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Se o número da porta fosse, por exemplo, 38, o senhor B não conseguia resolver o enigma?"
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Então, qual é o número da porta, que ambos viram, e cria ambiguidade à resposta?"
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        O número da porta tem que ser o 13, só com este o senhor B fica na dúvida, os filhos do senhor A têm idades (1, 6, 6) ou (2, 2, 9) anos?"
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Com qualquer outro número (38, 21, 16, 14, 11 ou 10) para a porta, o senhor B teria resolvido o problema sem informações adicionais."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Mas, o último dado “o mais velho toca violino” é fundamental para a resposta. "
+        }
+      ]
+    }
+  ],
+  "resolucao": {
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "        As idades dos 3 filhos do senhor A são 9 anos e tem 2 gémeos com 2 anos. Na situação (1, 6, 6) consideramos que não há um mais velho, apesar da medicina não concordar."
+      },
+      {
+        "tipo": "texto",
+        "texto": "        Será que 36 é o menor número com o qual podemos criar este enigma?"
+      },
+      {
+        "tipo": "texto",
+        "texto": "        Que outros números são propícios a um enunciado como este?"
+      },
+      {
+        "tipo": "texto",
+        "texto": "        E, se o senhor A tivesse 4 filhos, podíamos adaptar o problema para que valores do produto das idades?"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Observação:"
+      },
+      {
+        "tipo": "texto",
+        "texto": "        Mais tarde, já licenciado em Matemática, encontrei de novo este problema num enunciado de Olimpíadas Portuguesas de Matemática. Afinal, o amigo que me colocou o problema tinha sido desafiado por alguém que contactou com esse enunciado."
+      }
+    ]
+  }
+}

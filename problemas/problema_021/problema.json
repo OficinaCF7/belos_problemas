@@ -1,0 +1,92 @@
+{
+  "id": 21,
+  "titulo": "A raiz quadrada",
+  "tipo": "geométrico",
+  "blocos_enunciado": [
+    {
+      "tipo": "texto",
+      "texto": "        Hoje qualquer calculadora, mesmo a mais simples, e até telemóveis, indicam-nos, em breves instantes, a raiz quadrada de um número. Basta que tenham o símbolo  √."
+    },
+    {
+      "tipo": "texto",
+      "texto": "        Antes do uso de calculadoras no ensino, o cálculo da raiz quadrada de um número era feito com lápis e papel, como é usual dizer “feita à mão”. Os alunos dedicavam várias aulas e algumas horas de treino nesses cálculos repetitivos que muitos deles esqueciam após alguns anos. "
+    },
+    {
+      "tipo": "texto",
+      "texto": "        Para esse esquecimento contribuía, muitas vezes, o facto do algoritmo ser apresentado e treinado mas não justificado."
+    },
+    {
+      "tipo": "texto",
+      "texto": "        Para calcular a raiz quadrada de um número entre 100 e 10 000 que seja um quadrado perfeito, reparemos no seguinte:"
+    },
+    {
+      "tipo": "texto",
+      "texto": "o número procurado tem algarismos das dezenas e das unidades, ou seja, está entre 10 e 100 (numeração),"
+    },
+    {
+      "tipo": "texto",
+      "texto": "Digamos que o número é n = du, em que d é o algarismo das dezenas e u o das unidades,"
+    },
+    {
+      "tipo": "texto",
+      "texto": "\\({n}^{2}={\\left(du\\right)}^{2}={\\left(d\\times 10+u\\right)}^{2}\\)= Caso Notável da Multiplicação"
+    },
+    {
+      "tipo": "texto",
+      "texto": "\\[={\\left(d\\times 10\\right)}^{2}+2\\times d\\times 10\\times u+{u}^{2}=\\]"
+    },
+    {
+      "tipo": "texto",
+      "texto": "\\[=100\\times {d}^{2}+2\\times d\\times 10\\times u+{u}^{2}\\]"
+    },
+    {
+      "tipo": "texto",
+      "texto": "A igualdade"
+    },
+    {
+      "tipo": "texto",
+      "texto": "\\[{n}^{2}=100\\times {d}^{2}+2\\times d\\times 10\\times u+{u}^{2}\\]"
+    },
+    {
+      "tipo": "texto",
+      "texto": "pode ser escrita como "
+    },
+    {
+      "tipo": "texto",
+      "texto": "\\[{n}^{2}-100\\times {d}^{2}=2\\times d\\times 10\\times u+{u}^{2}\\]"
+    },
+    {
+      "tipo": "texto",
+      "texto": " ou "
+    },
+    {
+      "tipo": "texto",
+      "texto": "\\({n}^{2}-100\\times {d}^{2}=\\left(2\\times d\\times 10+u\\right)\\times u\\) "
+    },
+    {
+      "tipo": "texto",
+      "texto": "        Exemplificando, calculemos \\(\\sqrt{2401}\\) ."
+    },
+    {
+      "tipo": "texto",
+      "texto": "        \nEis o algoritmo "
+    },
+    {
+      "tipo": "texto",
+      "texto": "        Na primeira etapa descobrimos qual é o maior quadrado de um múltiplo de 10 menor ou igual do que 2401, é o 1600, para isso, dividimos 2401 em classes de 2 algarismos e observámos que o 16 é o maior quadrado menor ou igual do que 24, isso permitiu que descobríssemos o algarismo das dezenas, o 4, o número procurado está entre 40 e 50. O 1600 que aparece no algoritmo é o \\(100\\times {d}^{2}\\). O 801 é \\({n}^{2}-100\\times {d}^{2}\\) ."
+    },
+    {
+      "tipo": "texto",
+      "texto": "        Na segunda etapa temos que procurar um número u tal que \\(\\left(2\\times d\\times 10+u\\right)\\times u\\)  seja igual a 801. O 80 que aparece no algoritmo é \\(o 2\\times d\\times 10\\). O u = 9 é descoberto por tentativas."
+    },
+    {
+      "tipo": "texto",
+      "texto": "        Se o número \\({n}^{2}\\), no nosso caso 2401, não fosse um quadrado perfeito e pretendêssemos uma aproximação para a sua raiz quadrada com diversas casas decimais, acrescentávamos classes de 2 zeros à direita do número, no nosso caso 2401, 00 00. Cada classe de 2 zeros permite-nos calcular um algarismo da parte decimal de \\(\\sqrt{{n}^{2}}\\)."
+    },
+    {
+      "tipo": "texto",
+      "texto": "        Nota: Importa dizer que este algoritmo usa as operações: adição, subtração, multiplicação e potenciação."
+    }
+  ],
+  "ajudas": []
+}

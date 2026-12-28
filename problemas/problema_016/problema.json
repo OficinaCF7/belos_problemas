@@ -1,0 +1,105 @@
+{
+  "id": 16,
+  "titulo": "Reta definida pelos pontos médios num triângulo",
+  "tipo": "geométrico",
+  "blocos_enunciado": [
+    {
+      "tipo": "texto",
+      "texto": "        Num triângulo a reta definida pelos pontos médios de dois lados é paralela ao terceiro lado."
+    }
+  ],
+  "ajudas": [
+    {
+      "blocos": [
+        {
+          "tipo": "imagem",
+          "ficheiro": "image1.png"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Desenhe um triângulo e a reta referida no problema."
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        Na figura ao lado que polígonos vê? "
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        Na figura ao lado vemos claramente os triângulos [ABC] e [CDE] e o quadrilátero [ADEB]. "
+        },
+        {
+          "tipo": "imagem",
+          "ficheiro": "image2.png"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Se respondeu à Ajuda 1 com outros triângulos, por exemplo [AEB], tem razão, apesar de não terem os três lados desenhados, esses triângulos existem e podemos referir-nos a eles. O termo “vê” da Ajuda 1 é no sentido de terem todos os seus lados desenhados."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Se na figura vemos dois triângulos e um quadrilátero, é mais natural tentar comparar os triângulos. Faça-o."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Não se esqueça do que é pedido: DE//[AB]."
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        Os triângulos [ABC] e [CDE] têm um ângulo igual (\\(ACB=DCE\\)) e \\(\\frac{\\overline{AC}}{\\overline{CD}}=\\frac{\\overline{BC}}{\\overline{CE}}=2\\), então o que pode concluir?"
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        Os triângulos [ABC] e [CDE] são semelhantes (ver …)."
+        },
+        {
+          "tipo": "imagem",
+          "ficheiro": "image3.png"
+        },
+        {
+          "tipo": "texto",
+          "texto": "[ABC] é uma ampliação de [CDE], logo têm os ângulos internos iguais."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        \\(CDE=CAB\\) e \\(CED=CBA\\)"
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Como \\(CDE=CAB\\) então \\(ADE+DAB=180^\\circ\\) pois \\(CDE+ADE=180^\\circ\\) (formam um ângulo raso)."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        O V Axioma de Euclides (Axioma das paralelas, ver …) foi enunciado, por este matemático, da seguinte forma: (Ver melhor o enunciado)"
+        },
+        {
+          "tipo": "imagem",
+          "ficheiro": "image4.png"
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Se os ângulos internos formados por uma reta secante r e duas outras retas (s e t) formarem um ângulo inferior a um ângulo raso, então as retas s e t intersectam-se do lado em que os ângulos formam menos de 180º."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Assim, podemos concluir que DE//AB ou, como escrevemos no início do problema, DE//[AB]."
+        }
+      ]
+    }
+  ]
+}

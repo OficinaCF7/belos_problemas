@@ -1,0 +1,117 @@
+{
+  "id": 20,
+  "titulo": "Generalizações erradas B",
+  "tipo": "geométrico",
+  "blocos_enunciado": [
+    {
+      "tipo": "imagem",
+      "ficheiro": "image1.png"
+    },
+    {
+      "tipo": "texto",
+      "texto": "Desenhe uma circunferência, marque nela 2 pontos e trace a corda da circunferência que eles definem. "
+    },
+    {
+      "tipo": "texto",
+      "texto": "A circunferência ficou dividida em 2 regiões. "
+    },
+    {
+      "tipo": "imagem",
+      "ficheiro": "image2.png"
+    },
+    {
+      "tipo": "texto",
+      "texto": "Agora, marque mais um ponto e trace as cordas que puder. A circunferência ficou dividida em 4 regiões. Repita o processo para 4 pontos. "
+    }
+  ],
+  "ajudas": [
+    {
+      "blocos": [
+        {
+          "tipo": "imagem",
+          "ficheiro": "image3.png"
+        },
+        {
+          "tipo": "texto",
+          "texto": "A circunferência ficou dividida em 8 regiões. Mais uma vez, repita o processo para 5 pontos, com uma condição adicional: não pode haver um ponto do círculo que pertença simultaneamente a 3 cordas."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Em quantas regiões ficou dividida a circunferência?"
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Como começam a ser muitas é conveniente numerá-las."
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        Com 5 pontos, a circunferência ficou dividida em 16 regiões."
+        },
+        {
+          "tipo": "imagem",
+          "ficheiro": "image4.png"
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Repare,     com 2 pontos temos 2 regiões, "
+        },
+        {
+          "tipo": "texto",
+          "texto": "com 3 pontos temos 4 regiões, "
+        },
+        {
+          "tipo": "texto",
+          "texto": "com 4 pontos temos 8 regiões e"
+        },
+        {
+          "tipo": "texto",
+          "texto": "com 5 pontos temos 16 regiões."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Com 6 pontos, em quantas regiões ficará dividida a circunferência?"
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        Para terminar, desenhe uma nova circunferência, marque 6 pontos nela e trace todas as cordas de modo que não haja 3 que se intersectem num ponto."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Numere as regiões em que ficou dividida a circunferência."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Repita a contagem."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Deve estar a pensar que se esqueceu de numerar uma região ou que não cumpriu bem as regras colocadas."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Mas, na realidade, com 6 pontos obtêm-se 31 regiões e não 32 regiões como quase todos esperam."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Eis mais um exemplo do “perigo” de algumas generalizações."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Todos concordam que pelo facto de um dia sair à rua e encontrar um gato preto, depois outro gato preto etc. até 10 gatos pretos consecutivamente, não se pode concluir que todos os gatos sejam pretos."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Assim como, se mandarmos uma moeda “normal” ao ar e ela cair com a face euro voltada para cima e isso acontecer 10 ou 20 vezes seguidas, todos sabemos que, se continuarmos a mandá-la ao ar, ela cairá, mais cedo ou mais tarde, com a outra face voltada para cima."
+        }
+      ]
+    }
+  ]
+}

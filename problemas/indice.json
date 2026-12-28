@@ -35,14 +35,64 @@
     "pasta": "problema_006"
   },
   {
+    "numero": 9,
+    "titulo": "O mais velho toca violino",
+    "pasta": "problema_009"
+  },
+  {
+    "numero": 11,
+    "titulo": "Soma das amplitudes dos ângulos internos de um triângulo",
+    "pasta": "problema_011"
+  },
+  {
+    "numero": 12,
+    "titulo": "Amplitude de um ângulo externo de um triângulo",
+    "pasta": "problema_012"
+  },
+  {
+    "numero": 13,
+    "titulo": "Ângulos oposto de um paralelogramo",
+    "pasta": "problema_013"
+  },
+  {
     "numero": 14,
     "titulo": "Lados paralelos de um paralelogramo",
     "pasta": "problema_014"
   },
   {
+    "numero": 15,
+    "titulo": "Num paralelogramo as diagonais bissetam-se",
+    "pasta": "problema_015"
+  },
+  {
+    "numero": 16,
+    "titulo": "Reta definida pelos pontos médios num triângulo",
+    "pasta": "problema_016"
+  },
+  {
     "numero": 17,
     "titulo": "Pontos médios de um quadrilátero",
     "pasta": "problema_017"
+  },
+  {
+    "numero": 18,
+    "titulo": "Relação entre áreas do quadrilátero e do paralelogramo",
+    "pasta": "problema_018"
+  },
+  {
+    "numero": 19,
+    "titulo": "Generalizações erradas A",
+    "pasta": "problema_019"
+  },
+  {
+    "numero": 20,
+    "titulo": "Generalizações erradas - B",
+    "pasta": "problema_020"
+  },
+  {
+    "numero": 21,
+    "titulo": "A raiz quadrada",
+    "pasta": "problema_021"
   },
   {
     "numero": 25,
@@ -51,7 +101,7 @@
   },
   {
     "numero": 26,
-    "titulo": "Quadrado de um número primo, maior do que dois, adicionado a um número entre 100 e 200",
+    "titulo": "Outra forma de quadrar um triângulo",
     "pasta": "problema_026"
   },
   {
