@@ -72,6 +72,10 @@
       "texto": "        \nEis o algoritmo "
     },
     {
+      "tipo": "imagem",
+      "ficheiro": "image1.png"
+    },
+    {
       "tipo": "texto",
       "texto": "        Na primeira etapa descobrimos qual é o maior quadrado de um múltiplo de 10 menor ou igual do que 2401, é o 1600, para isso, dividimos 2401 em classes de 2 algarismos e observámos que o 16 é o maior quadrado menor ou igual do que 24, isso permitiu que descobríssemos o algarismo das dezenas, o 4, o número procurado está entre 40 e 50. O 1600 que aparece no algoritmo é o \\(100\\times {d}^{2}\\). O 801 é \\({n}^{2}-100\\times {d}^{2}\\) ."
     },

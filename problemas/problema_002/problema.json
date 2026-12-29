@@ -1,0 +1,89 @@
+{
+  "id": 2,
+  "titulo": "Seno de 60º",
+  "tipo": "geométrico",
+  "blocos_enunciado": [
+    {
+      "tipo": "texto",
+      "texto": "        Calcule o Seno de 60º. "
+    }
+  ],
+  "ajudas": [
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        Desenhe um triângulo equilátero. "
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "imagem",
+          "ficheiro": "image1.png"
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Quais são as medidas das amplitudes dos ângulos internos do triângulo que desenhou na Ajuda 1? "
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        Trace uma altura do triângulo equilátero. Este ficou dividido em 2 triângulos retângulos."
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        Num dos triângulos retângulos em que ficou dividido o triângulo equilátero, pode calcular o sen 60º, uma vez que pode determinar o cateto adjacente (a medida do seu comprimento é metade do lado do triângulo equilátero, porquê?)."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Sabendo um cateto e a hipotenusa de um triângulo retângulo, consegue determinar o outro cateto. Usando que Teorema?"
+        }
+      ]
+    }
+  ],
+  "resolucao": {
+    "blocos": [
+      {
+        "tipo": "imagem",
+        "ficheiro": "image2.png"
+      },
+      {
+        "tipo": "imagem",
+        "ficheiro": "image3.png"
+      },
+      {
+        "tipo": "texto",
+        "texto": "        \\(\\cos 60^\\circ\\)= \\(\\frac{\\overline{DC}}{\\overline{BC}}\\)= \\(\\frac{\\frac{a}{2}}{a}\\) =\\(\\frac{1}{2}\\)"
+      },
+      {
+        "tipo": "texto",
+        "texto": "        \\({\\overline{BD}}^{2}+{\\overline{DC}}^{2}={\\overline{BC}}^{2}\\)pelo Teorema de Pitágoras pois [BCD] é um triângulo retângulo, ou seja, "
+      },
+      {
+        "tipo": "texto",
+        "texto": "\\({\\overline{BD}}^{2}={a}^{2}-{\\left(\\frac{a}{2}\\right)}^{2}\\) \\(<=>{\\overline{BD}}^{2}={a}^{2}-\\frac{{a}^{2}}{4}<=>\\) \\({\\overline{BD}}^{2}=\\frac{3.{a}^{2}}{4}\\), "
+      },
+      {
+        "tipo": "texto",
+        "texto": "então \\(\\overline{BD}=a.\\frac{\\sqrt{3}}{2}\\)."
+      },
+      {
+        "tipo": "texto",
+        "texto": "        Podemos escrever que sen 60º =\\(\\frac{a.\\frac{\\sqrt{3}}{2}}{a}\\)=\\(\\frac{ \\sqrt{3}}{2}\\)=0,866…"
+      },
+      {
+        "tipo": "texto",
+        "texto": "        É um número irracional. "
+      }
+    ]
+  }
+}
