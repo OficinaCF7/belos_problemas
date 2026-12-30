@@ -1,0 +1,221 @@
+{
+  "id": 6,
+  "titulo": "Número mínimo de perguntas para adivinhar um número de telemóvel",
+  "tipo": "geométrico",
+  "blocos_enunciado": [
+    {
+      "tipo": "texto",
+      "texto": "    Suponha que quer saber o número de telemóvel duma pessoa, qual é o menor número de perguntas que deve fazer para o conseguir, sabendo que só lhe responde Sim ou Não?"
+    },
+    {
+      "tipo": "texto",
+      "texto": "    Suponhamos que os 30 milhões de números de telemóveis estão todos atribuídos."
+    }
+  ],
+  "ajudas": [
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "    Pode perguntar se é o 910 000 000 etc até 919 999 999, depois 930 000 000 até 939 999 999 e, finalmente, de 960 000 000 até 969 999 999. Esta estratégia pode levá-lo a fazer 29 999 999 de perguntas. Como há números do tipo 92xxxxxxx, o número de perguntas aumenta. Com certeza, acha este número de questões demasiado grande. Pode tentar saber cada um dos algarismos, isoladamente."
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "    Consegue saber o algarismo das unidades com poucas perguntas. Quantas no mínimo?"
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "    Se respondeu 10 à pergunta da Ajuda 2, volte a pensar na questão, consegue com menos."
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "    Se pensou em fazer as perguntas: “O algarismo das unidades é zero?”, “O algarismo das unidades é um?”, …, “O algarismo das unidades é nove?”. Repare que a décima não precisa fazê-la, pois se a resposta foi negativa a nove destas questões, obviamente, o algarismo é o da décima pergunta que assim nem precisa efetuar. "
+        },
+        {
+          "tipo": "texto",
+          "texto": "     Logo, com 9 questões, no máximo, consegue descobrir o algarismo das unidades. Conseguimos baixar de quase 30 milhões de perguntas para 9×7+2=65."
+        },
+        {
+          "tipo": "texto",
+          "texto": "    Mas é possível com menos perguntas."
+        },
+        {
+          "tipo": "texto",
+          "texto": "    Comece por esta: “O algarismo das unidades é menor do que 5? E agora, consegue sabê-lo com quantas perguntas?"
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "    Se respondeu 5, pensando seguir a estratégia anterior, após a resposta, ou seja, percorrendo os diversos algarismos, não o consegue com o menor número de perguntas."
+        },
+        {
+          "tipo": "texto",
+          "texto": "    Repare que é possível com 4 questões:"
+        },
+        {
+          "tipo": "texto",
+          "texto": "    Primeira questão: O algarismo das unidades é menor do que 5?"
+        },
+        {
+          "tipo": "texto",
+          "texto": "    Segunda questão: Se a resposta à primeira questão foi Sim"
+        },
+        {
+          "tipo": "texto",
+          "texto": "O algarismo das unidades é menor do que 3?"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Se a resposta à primeira questão foi Não"
+        },
+        {
+          "tipo": "texto",
+          "texto": "O algarismo das unidades é menor do que 8?"
+        },
+        {
+          "tipo": "texto",
+          "texto": "    Terceira questão: Se a resposta a 2 a) foi Sim"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Descubra como proceder."
+        },
+        {
+          "tipo": "texto",
+          "texto": "O algarismo das unidades é menor do que 3?"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Se a resposta a 2 a) foi Não, basta perguntar se o algarismo das unidades é 3."
+        },
+        {
+          "tipo": "texto",
+          "texto": "Adapte agora para pergunta 2 b)."
+        },
+        {
+          "tipo": "texto",
+          "texto": "Desta forma consegue determinar o algarismo das unidades com apenas 4 questões. Então responda, novamente, ao problema."
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "    Da mesma forma que determinou o algarismo das unidades, pode determinar o das dezenas, … e o das unidades de milhão, ou seja, com 7 × 4 = 28 fica a conhecer sete algarismos do número. Como o das centenas de milhão é sempre 9 e o das dezenas de milhão é 1, 2, 3 ou 6, este consegue descobri-lo, no máximo, com 2 perguntas. Neste momento deve pensar que 30 é o menor número de perguntas para se conseguir saber o número de telemóvel de outra pessoa que responda apenas Sim ou Não às questões. Está enganado, é possível com menos."
+        }
+      ]
+    }
+  ],
+  "resolucao": {
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "    Primeira questão: “O algarismo das dezenas de milhão é 1?”"
+      },
+      {
+        "tipo": "texto",
+        "texto": "    Segunda questão: “O algarismo das dezenas de milhão é 3?”"
+      },
+      {
+        "tipo": "texto",
+        "texto": "    Com as respostas a estas duas perguntas (ou apenas uma) falta descobrir 7 algarismos."
+      },
+      {
+        "tipo": "texto",
+        "texto": "    Calculemos algumas potências de 2."
+      },
+      {
+        "tipo": "texto",
+        "texto": "\\[\\begin{array}{|c|c|c|c|c|c|c|}\\hline \\phantom{0} & = & 1 & \\phantom{0} & \\phantom{0} & = & 4096 \\\\ \\hline \\phantom{0} & = & 2 & \\phantom{0} & \\phantom{0} & = & 8192 \\\\ \\hline \\phantom{0} & = & 4 & \\phantom{0} & \\phantom{0} & = & 16384 \\\\ \\hline \\phantom{0} & = & 8 & \\phantom{0} & \\phantom{0} & = & 32768 \\\\ \\hline \\phantom{0} & = & 16 & \\phantom{0} & \\phantom{0} & = & 65536 \\\\ \\hline \\phantom{0} & = & 32 & \\phantom{0} & \\phantom{0} & = & 131072 \\\\ \\hline \\phantom{0} & = & 64 & \\phantom{0} & \\phantom{0} & = & 262144 \\\\ \\hline \\phantom{0} & = & 128 & \\phantom{0} & \\phantom{0} & = & 524288 \\\\ \\hline \\phantom{0} & = & 256 & \\phantom{0} & \\phantom{0} & = & 1048576 \\\\ \\hline \\phantom{0} & = & 512 & \\phantom{0} & \\phantom{0} & = & 2097152 \\\\ \\hline \\phantom{0} & = & 1024 & \\phantom{0} & \\phantom{0} & = & 4194304 \\\\ \\hline \\phantom{0} & = & 2048 & \\phantom{0} & \\phantom{0} & = & 8388608 \\\\ \\hline\\end{array}\\]"
+      },
+      {
+        "tipo": "texto",
+        "texto": "    Terceira (ou segunda) questão: “O número de telemóvel é menor ou igual do que 9A8388608”."
+      },
+      {
+        "tipo": "texto",
+        "texto": "    Em que A é o número determinado antes desta pergunta."
+      },
+      {
+        "tipo": "texto",
+        "texto": "    Quarta (ou terceira) questão: Se a reposta à anterior pergunta foi Sim"
+      },
+      {
+        "tipo": "texto",
+        "texto": "        “O número de telemóvel é menor ou igual do que 9A4194304?”"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Se a reposta à anterior pergunta foi Não"
+      },
+      {
+        "tipo": "texto",
+        "texto": "        “O número de telemóvel é menor ou igual do que 9A9237184?”"
+      },
+      {
+        "tipo": "texto",
+        "texto": "    Quinta (ou quarta) questão: Se a reposta à alínea a) da pergunta anterior foi Sim"
+      },
+      {
+        "tipo": "texto",
+        "texto": "        “O número de telemóvel é menor ou igual do que 9A2097152?”"
+      },
+      {
+        "tipo": "texto",
+        "texto": "    Se a reposta à alínea a) da pergunta anterior foi Não"
+      },
+      {
+        "tipo": "texto",
+        "texto": "        “O número de telemóvel é menor ou igual do que 9A6291456?”"
+      },
+      {
+        "tipo": "texto",
+        "texto": "    Se a reposta à alínea b) da pergunta anterior foi Sim"
+      },
+      {
+        "tipo": "texto",
+        "texto": "        “O número de telemóvel é menor ou igual do que 9A8812896?”"
+      },
+      {
+        "tipo": "texto",
+        "texto": "    Se a reposta à alínea b) da pergunta anterior foi Não"
+      },
+      {
+        "tipo": "texto",
+        "texto": "        “O número de telemóvel é menor ou igual do que 9A9761472?"
+      },
+      {
+        "tipo": "texto",
+        "texto": "etc"
+      },
+      {
+        "tipo": "texto",
+        "texto": "    Consegue o objetivo, nas hipóteses mais difíceis, após 26 perguntas."
+      },
+      {
+        "tipo": "texto",
+        "texto": "    Será que é possível melhorar ainda mais?"
+      },
+      {
+        "tipo": "texto",
+        "texto": "    Impressionante este percurso que nos permitiu baixar sucessivamente de 29 999 999 para 72, depois para 65, a seguir para 30 e, finalmente, para 26."
+      }
+    ]
+  }
+}

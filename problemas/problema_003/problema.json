@@ -1,0 +1,69 @@
+{
+  "id": 3,
+  "titulo": "Seno de 45º",
+  "tipo": "geométrico",
+  "blocos_enunciado": [
+    {
+      "tipo": "texto",
+      "texto": "        Calcule o Seno de 45º. "
+    }
+  ],
+  "ajudas": [
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        Desenhe um triângulo retângulo isósceles. "
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "imagem",
+          "ficheiro": "image1.png"
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Quais são as medidas das amplitudes dos ângulos internos do triângulo que desenhou na Ajuda1? "
+        },
+        {
+          "tipo": "texto",
+          "texto": "        E quanto medem os seus lados?"
+        }
+      ]
+    }
+  ],
+  "resolucao": {
+    "blocos": [
+      {
+        "tipo": "imagem",
+        "ficheiro": "image2.png"
+      },
+      {
+        "tipo": "texto",
+        "texto": "        \\(\\overline{BC}\\)=?"
+      },
+      {
+        "tipo": "texto",
+        "texto": "\\({\\overline{BC}}^{2}={\\overline{AC}}^{2}+{\\overline{AB}}^{2}\\)pelo Teorema de Pitágoras, então"
+      },
+      {
+        "tipo": "texto",
+        "texto": "\\({\\overline{BC}}^{2}={a}^{2}+{a}^{2} <=>{\\overline{BC}}^{2}=2.{a}^{2}\\), ou seja, \\(\\overline{BC}=a.\\sqrt{2}\\)."
+      },
+      {
+        "tipo": "texto",
+        "texto": "        Podemos escrever que sen 45º =\\(\\frac{a}{a.\\sqrt{2}}\\)= \\(\\frac{1}{ \\sqrt{2} }\\)= 0,707…"
+      },
+      {
+        "tipo": "texto",
+        "texto": "        Nota: Normalmente aparece nos livros com outra forma"
+      },
+      {
+        "tipo": "texto",
+        "texto": "\\(\\frac{1}{\\sqrt{2}}\\)= \\(\\frac{1\\times \\sqrt{2}}{\\sqrt{2}\\times \\sqrt{2}}\\)=\\(\\frac{\\sqrt{2}}{2}\\)"
+      }
+    ]
+  }
+}

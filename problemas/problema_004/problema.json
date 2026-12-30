@@ -1,0 +1,129 @@
+{
+  "id": 4,
+  "titulo": "Quadrados num tabuleiro",
+  "tipo": "geométrico",
+  "blocos_enunciado": [
+    {
+      "tipo": "texto",
+      "texto": "        Quantos quadrados há num tabuleiro de Damas Clássicas (ou de Xadrez)?"
+    },
+    {
+      "tipo": "texto",
+      "texto": "        Um tabuleiro de Damas Clássicas é um quadrado 8×8."
+    }
+  ],
+  "ajudas": [
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        Se respondeu 1, 64 ou 65 não acertou. Desenhe um tabuleiro e veja melhor."
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        Repare que há quadrados de várias dimensões."
+        },
+        {
+          "tipo": "texto",
+          "texto": "\\[\\begin{array}{|c|c|c|c|c|c|c|c|}\\hline \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} \\\\ \\hline \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} \\\\ \\hline \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} \\\\ \\hline \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} \\\\ \\hline \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} \\\\ \\hline \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} \\\\ \\hline \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} \\\\ \\hline \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} \\\\ \\hline\\end{array}\\]"
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Quantos quadrados há de cada dimensão?"
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        De dimensão 8×8 só há 1 quadrado. De dimensão 1×1 há 64 quadrados. Estes são os mais fáceis de contar. Os de dimensão 7×7 também se contam com facilidade, são 4."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Quantos quadrados há de dimensão 6×6?"
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        Tendo em atenção a seguinte numeração dos quadrados: "
+        },
+        {
+          "tipo": "texto",
+          "texto": "\\[\\begin{array}{|c|c|c|c|c|c|c|c|}\\hline 1,1 & 1,2 & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & 1,8 \\\\ \\hline 2,1 & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} \\\\ \\hline \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} \\\\ \\hline \\phantom{0} & \\phantom{0} & 4,3 & 4,4 & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} \\\\ \\hline \\phantom{0} & \\phantom{0} & \\phantom{0} & 5,4 & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} \\\\ \\hline \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & 6,6 & 6,7 & \\phantom{0} \\\\ \\hline \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & 7,6 & \\phantom{0} & \\phantom{0} \\\\ \\hline \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & \\phantom{0} & 8,8 \\\\ \\hline\\end{array}\\]"
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Podemos enumerar quais os quadrados 6×6 que há no tabuleiro: do quadrado 1,1 ao 6,6; outro do 1,2 ao 6,7; outro do 1,3 ao 6,8; do 2,1 ao 7,6; do 2,2 ao 7,7; do 2,3 ao 7,8; do 3,1 ao 8,6; do 3,2 ao 8,7 e, finalmente, do 3,3 ao 8,8."
+        },
+        {
+          "tipo": "texto",
+          "texto": "Há 9 quadrados 6×6 no tabuleiro. "
+        },
+        {
+          "tipo": "texto",
+          "texto": "Quantos quadrados 5×5 tem o referido tabuleiro?"
+        }
+      ]
+    },
+    {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "        Com um raciocínio análogo ao da contagem dos quadrados 6×6, concluímos que há 16 quadrados 5×5."
+        },
+        {
+          "tipo": "texto",
+          "texto": "        Adivinhou, as questões seguintes são: quantos quadrados 4×4, 3×3 e 2×2 existem no tabuleiro de Damas Clássicas?"
+        }
+      ]
+    }
+  ],
+  "resolucao": {
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "        Um tabuleiro de Damas Clássicas tem:"
+      },
+      {
+        "tipo": "texto",
+        "texto": "\\[\\begin{array}{|c|c|c|}\\hline 1 & quadrado & 8×8 \\\\ \\hline 4 & quadrados & 7×7 \\\\ \\hline 9 & quadrados & 6×6 \\\\ \\hline 16 & quadrados & 5×5 \\\\ \\hline 25 & quadrados & 4×4 \\\\ \\hline 36 & quadrados & 3×3 \\\\ \\hline 49 & quadrados & 2×2 \\\\ \\hline 64 & quadrados & 1×1 \\\\ \\hline\\end{array}\\]"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Então um tabuleiro de Damas Clássicas tem, no total, "
+      },
+      {
+        "tipo": "texto",
+        "texto": "1 + 4 + 9 + 16 + 25 + 36 + 49 + 64 = 204 quadrados."
+      },
+      {
+        "tipo": "texto",
+        "texto": "As parcelas deste cálculo são números de que tipo?"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Se respondeu “são números quadrados”, tem razão."
+      },
+      {
+        "tipo": "texto",
+        "texto": "E, se tivesse tabuleiros 10×10 ou 20×20, conseguia indicar o número de quadrados que contêm?"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Podia proceder como fez com o de 8×8, mas há uma forma mais simples, usando a fórmula:"
+      },
+      {
+        "tipo": "texto",
+        "texto": "1 + 4 + 9 + … + \\({n}^{2}\\)= \\(\\frac{n.\\left(n+1\\right).\\left(2.n+1\\right)}{6}\\)."
+      }
+    ]
+  }
+}
